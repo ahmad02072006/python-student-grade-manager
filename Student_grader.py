@@ -50,6 +50,3 @@ save_data('students.txt')
 
 
 
-
-
-
