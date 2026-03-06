@@ -1,7 +1,6 @@
 students={}
 def add_student(name):
     students[name]=[]
-
 def add_grade(name,grade):
     students[name].append(grade)
 
